@@ -658,9 +658,9 @@ html.menu-blokada { overflow: hidden; }
         <div class="hero__panel szklo hero__wejscie">
           <p class="lead">Budujemy miejsca,<br>nie osiedla.</p>
           <p class="tekst tekst--duzy">Veo Development narodziło się z prostego pytania: dlaczego tak trudno dziś znaleźć mieszkanie, w którym chce się zostać na dłużej? Zamiast szukać odpowiedzi u innych, postanowiliśmy zbudować ją sami.</p>
-          <p class="termin">Start budowy: wiosna 2027 <span class="termin__strzalka" aria-hidden="true">↴</span></p>
+          <p class="termin">Start budowy: lato 2027 <span class="termin__strzalka" aria-hidden="true">↴</span></p>
           <div class="odliczanie" aria-live="off">
-            <p class="drobne">Do planowanego startu (1 marca 2027) zostało</p>
+            <p class="drobne">Do planowanego startu (1 czerwca 2027) zostało</p>
             <div class="odliczanie__komorki">
               <div class="odliczanie__komorka"><b id="cd-d">—</b>dni</div>
               <div class="odliczanie__komorka"><b id="cd-h">—</b>godz.</div>
@@ -716,7 +716,7 @@ html.menu-blokada { overflow: hidden; }
       <div class="liczby">
         <div data-wejscie><span class="liczba" data-liczba="2026">2026</span><p><b>Zakup działki</b>Grunt pod pierwszą inwestycję.</p></div>
         <div data-wejscie style="--opoznienie:.1s"><span class="liczba" data-liczba="1" data-pad="2">01</span><p><b>Inwestycja w przygotowaniu</b>Jedna naraz, dopilnowana osobiście.</p></div>
-        <div data-wejscie style="--opoznienie:.2s"><span class="liczba" data-liczba="2027">2027</span><p><b>Start budowy</b>Planowany na wiosnę.</p></div>
+        <div data-wejscie style="--opoznienie:.2s"><span class="liczba" data-liczba="2027">2027</span><p><b>Start budowy</b>Planowany na lato.</p></div>
       </div>
     </div>
   </section>
@@ -845,7 +845,7 @@ html.menu-blokada { overflow: hidden; }
           <li class="punkt punkt--gotowy" data-wejscie><span class="punkt__status">Zakończone</span><h3>Grunt</h3><p>Działka pod pierwszą inwestycję jest już nasza.</p></li>
           <li class="punkt punkt--teraz" data-wejscie style="--opoznienie:.08s"><span class="punkt__status">W trakcie</span><h3>Projekt</h3><p>Szukamy pracowni architektonicznej. Koncepcja gotowa jesienią 2026.</p></li>
           <li class="punkt" data-wejscie style="--opoznienie:.16s"><span class="punkt__status">Zima 2026</span><h3>Pozwolenia</h3><p>Formalności administracyjne i pozwolenie na budowę.</p></li>
-          <li class="punkt" data-wejscie style="--opoznienie:.24s"><span class="punkt__status">Wiosna 2027</span><h3>Realizacja</h3><p>Start prac budowlanych, zgodnie z przyjętymi standardami jakości.</p></li>
+          <li class="punkt" data-wejscie style="--opoznienie:.24s"><span class="punkt__status">Lato 2027</span><h3>Realizacja</h3><p>Start prac budowlanych, zgodnie z przyjętymi standardami jakości.</p></li>
         </ol>
       </div>
     </div>
@@ -1555,7 +1555,7 @@ html.menu-blokada { overflow: hidden; }
   });
 
   /* countdown to the planned start of construction */
-  var start = new Date("2027-03-01T00:00:00+01:00").getTime();
+  var start = new Date("2027-06-01T00:00:00+02:00").getTime();
   var cd = { d: document.getElementById("cd-d"), h: document.getElementById("cd-h"), m: document.getElementById("cd-m"), s: document.getElementById("cd-s") };
   function dwa(v) { return v < 10 ? "0" + v : String(v); }
   function tyk() {
